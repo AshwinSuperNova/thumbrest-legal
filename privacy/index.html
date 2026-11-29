@@ -38,7 +38,7 @@ footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 <body>
 <main>
 <h1>ThumbRest Privacy Policy</h1>
-<p><strong>Effective date:</strong> 21 November 2026</p>
+<p><strong>Effective date:</strong> 29 November 2026</p>
 <p>ThumbRest helps you spend less time in reel and short-video feeds. This page explains, in plain words, what the app looks at, what it keeps, what leaves your phone, and how to delete it.</p>
 <p>ThumbRest is made by Ashwin Chinnu (developer name "Founder Lab"), in India. In this policy, "we" and "us" means him. App package: <code>world.planetx.thumbrest</code>.</p>
 <p>Questions or requests: <strong>hello@planet-x.world</strong></p>
@@ -46,11 +46,11 @@ footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 <ul>
 <li>What ThumbRest sees on your screen stays on your phone. It is never saved, logged or sent anywhere.</li>
 <li>ThumbRest never reads your messages or passwords.</li>
-<li>No ads. No analytics or tracking tools. We never sell your data.</li>
-<li>You can use ThumbRest without an account. Then nothing about you is sent to our server, unless you turn on the optional anonymous "Help fix filters" reports (section 5).</li>
+<li>ThumbRest shows no ads of its own. No analytics or tracking tools. We never sell your data.</li>
+<li>You can use ThumbRest without an account. Then nothing about you is sent to our server, unless you start Pro's free days or buy Pro (then a nameless account is made for this phone, see the Pro section), or turn on the optional anonymous "Help fix filters" reports (section 5).</li>
 <li>ThumbRest downloads small detection-rule updates from our server. A download sends nothing about you or what you watch.</li>
-<li>If you sign in with Google, we keep your account, your daily totals of the last 30 days and your streak, your Friends data, and, for Pro, your purchase details. Your limits, plan and settings stay on your phone. Never anything from your screen.</li>
-<li>You can delete your account in the app at any time. We then keep only two scrambled codes, so the free Pro days can't be used twice.</li>
+<li>If you sign in with Google, we keep your account, your daily totals of the last 30 days and your streak, your Friends data, and, for Pro, your purchase details. Each day's total is kept with the limit it was measured against. Your plan and other settings stay on your phone. Never anything from your screen.</li>
+<li>You can delete your account in the app at any time. We then keep only two scrambled codes, so the free Pro days can't be used twice. If you never signed in, the only thing on our server is the nameless Pro account, and Settings &gt; Privacy and data &gt; Delete all data removes it.</li>
 </ul>
 <h2 id="1-accessibility-service-counting-and-resting-reels">1. Accessibility service (counting and resting reels)</h2>
 <p>ThumbRest needs Android's accessibility service to work. You turn it on yourself in Android Settings, after ThumbRest shows you what it does and you tap "I agree".</p>
@@ -59,9 +59,13 @@ footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 <ul>
 <li>counts the clips you watch and the time you spend in reel feeds;</li>
 <li>shows your counter (Flick) and your alerts;</li>
-<li>when a limit or rest <strong>you set</strong> is reached (for example a daily limit, Reels Off, Sleep or Study), covers the reel feed and presses Back or Home to take you out of it. Chats and the rest of the app keep working;</li>
-<li>if you turn on a feed lock (Messages only, Home feed, Explore or Facebook's Home feed), covers only that part of the app's screen. Chats and Stories are never covered;</li>
-<li>if you chose a place to go instead of the feed (for example your Instagram chats, YouTube Subscriptions, Facebook Messages, or a web link you saved), opens that place.</li>
+<li>when you open reels, every 10 minutes in a row, or when a limit or rest <strong>you set</strong> is reached (a daily limit, Sleep, Study, a cool-down), shows a full-screen ThumbRest screen over the reel feed (the reel pause, a breather, a cool-down or the resting screen). It presses Back or Home only after you tap a button on that screen (for example "Go back", "Leave" or "Quit reels now"), or goes Home if that screen can't open. Chats and the rest of the app keep working;</li>
+<li>while reels are locked, puts a small ThumbRest lock over the Shorts, Reels or Spotlight button in YouTube, Instagram, Facebook and Snapchat (never the Lite apps), so a tap on it opens nothing. It presses nothing;</li>
+<li>outside reels, in those apps, notices when you scroll. After about 10 minutes of near-continuous scrolling it offers a breather. It also checks whether a typing box is on screen, so it stays out of chats. It reads no text for this;</li>
+<li>if you turn on a feed lock (Messages only, Home feed, Explore or Facebook's Home feed), covers only that part of the app's screen and scrolls that feed back to the top under the cover. Chats and Stories are never covered;</li>
+<li>if you chose a place to go instead of the feed (for example your Instagram chats, YouTube Subscriptions, Facebook Messages, or a web link you saved), opens that place after you tap its button. A better thing to do (another app, or your dialer with a contact you picked) and YouTube's search in Study mode also open after you tap. The one case with no tap: if you turn on Open it automatically for My link, your own link opens by itself when a daily limit is reached, once a day for each app;</li>
+<li>with Open chats instead, opens Instagram's chats by link, or taps Instagram's chats tab;</li>
+<li>when you tap a ThumbRest button that opens reels (Use extra time, or Open Instagram Reels in setup), taps Instagram's Reels tab if Instagram opens on Home.</li>
 </ul>
 <p>For an app you give a whole-app limit, ThumbRest only notes when that app is open. It reads nothing else from it.</p>
 <p>If you use <strong>Teach ThumbRest</strong>, it saves on your phone the names of the on-screen parts (view ids) of your Instagram Home and chats, so the covers fit your phone. It saves nothing that is on your screen, and <strong>Forget what ThumbRest learned</strong> deletes it.</p>
@@ -69,23 +73,24 @@ footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 <p><strong>ThumbRest never:</strong></p>
 <ul>
 <li>reads your messages, passwords or what you type;</li>
-<li>types for you, or taps or scrolls anything you didn't set up. Its only actions are the ones above: Back, Home, opening the place you chose, tapping Instagram's own chats button when Messages only is on, scrolling Instagram's Home back to the top under its cover, passing your swipe on the Shorts cover to YouTube's list under it, and pausing a playing video while a ThumbRest screen is up;</li>
+<li>types for you, or taps or scrolls anything you didn't set up. Its only taps are: Back or Home when you tap Go back or Leave on ThumbRest's screen (or Home if that screen can't open), Instagram's chats tab when Open chats instead is on, and Instagram's Reels tab when you tap a ThumbRest button that opens reels. Its other actions are the ones above, plus scrolling a covered Home feed to the top, passing your swipe on the Shorts cover to YouTube's list under it, and pausing a playing video while a ThumbRest screen is up;</li>
 <li>watches or covers Android Settings or the app installer;</li>
 <li>uses the accessibility service to stop you turning it off or uninstalling the app;</li>
 <li>sends anything it sees on screen off your phone.</li>
 </ul>
 <p>You can turn the service off at any time in Android Settings &gt; Accessibility.</p>
 <h2 id="2-usage-access-optional">2. Usage access (optional)</h2>
-<p>If you turn on Usage access in Android Settings, ThumbRest reads, on your phone, how long the reel apps it supports (Instagram, YouTube, TikTok, Snapchat, Facebook, Moj, ShareChat, X, Josh, Instagram Lite, Facebook Lite and Reddit) were on screen today and how many times you opened them. It ignores every other app.</p>
+<p>If you turn on Usage access in Android Settings, ThumbRest reads, on your phone, how long the reel apps it supports (Instagram, YouTube, TikTok, Snapchat, Facebook, Moj, ShareChat, X, Josh, Instagram Lite, Facebook Lite and Reddit) were on screen in the last 7 days, and how many times you opened them. It ignores every other app.</p>
 <p>This is used only to:</p>
 <ul>
-<li>show you how much of that time was reels;</li>
+<li>suggest your starting plan in setup (a little under your average daily time in those apps);</li>
+<li>show you how much of that time was reels, for today and for the week;</li>
 <li>track your reels goal, with at most one gentle notification a day when today goes over it;</li>
 <li>make a whole-app limit on a reel app more accurate, by counting the time that app is really on screen.</li>
 </ul>
-<p>These numbers are kept in memory while you look at them. They are not saved for display, not backed up, not synced, not sent to our server or to anyone else, and not used for ads.</p>
-<p>What is saved on your phone: the reels goal you choose, the date its notification was last shown, the time until which the ask for Usage access is hidden, and, for a reel app you put a whole-app limit on, that limit's daily count.</p>
-<p>Usage access is off until you turn it on. ThumbRest works without it. You can turn it off at any time in Android Settings.</p>
+<p>These numbers are kept in memory while you look at them. The per-app and per-day figures are not saved, not backed up, not synced, not sent to our server or to anyone else, and not used for ads.</p>
+<p>What is saved on your phone: the daily time in the plan you accept in setup, the reels goal you choose, the date its notification was last shown, the time until which the ask for Usage access is hidden, and, for a reel app you put a whole-app limit on, that limit's daily count. Your plan is a setting, so it stays on your phone and is never sent to our server.</p>
+<p>Usage access is off until you turn it on. ThumbRest works without it (setup then asks you one question instead). You can turn it off at any time in Android Settings.</p>
 <h2 id="3-uninstall-protection-optional-off-by-default">3. Uninstall protection (optional, off by default)</h2>
 <p>If you turn on <strong>Uninstall protection</strong> (Settings &gt; Strict mode), ThumbRest asks Android to add it as a "device admin app" with <strong>no powers</strong>. The only effect: Android asks you to turn this off before ThumbRest can be uninstalled.</p>
 <ul>
@@ -96,7 +101,7 @@ footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 </ul>
 <h2 id="4-other-permissions">4. Other permissions</h2>
 <ul>
-<li><strong>Notifications:</strong> for your reel time alerts, break and protection-status alerts (for example "counting has stopped"). No marketing.</li>
+<li><strong>Notifications:</strong> for your reel-time alerts, a quiet note after 20 minutes of reels, your reels goal, the end of a break, protection alerts (for example "counting has stopped"), a daily "ThumbRest is off" reminder, the weekly wrap on Mondays, and a note before a Pro trial ends. No marketing.</li>
 <li><strong>Run in the background (battery):</strong> ThumbRest may ask once, with a reason first, to be left out of battery saving, so your phone doesn't stop the counting. You can say no.</li>
 <li><strong>Start after restart:</strong> after your phone restarts, ThumbRest wakes up to restore your limits and check that counting still works.</li>
 <li><strong>Internet:</strong> used only for Google sign-in, backup, Friends and Pro. Never for ads or tracking.</li>
@@ -105,7 +110,7 @@ footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 </ul>
 <h2 id="5-what-stays-on-your-phone">5. What stays on your phone</h2>
 <p>Your clip counts, times, limits, rests, schedules, app limits, progress and settings are stored on your phone. They are left out of Android's cloud backup and phone-to-phone transfer.</p>
-<p>If you never sign in, nothing about you is sent to our server (except the optional reports below, if you turn them on).</p>
+<p>If you never sign in, the only things sent to our server are the nameless Pro account, if you start the free Pro days or buy Pro (section 7), and the optional reports below, if you turn them on.</p>
 <p>To erase it: Settings &gt; Delete all data, or uninstall ThumbRest.</p>
 <h3 id="rule-updates">Rule updates</h3>
 <p>ThumbRest downloads signed rule files from our server that tell it how Instagram, YouTube and the other supported apps look today, so a filter that broke after an app update can be fixed without a new ThumbRest release. A download is a plain file request: it sends no account, no id and nothing about what you watch. Like any internet request, our host sees your network address for that moment; we do not store it. You can't turn this off, because it only downloads.</p>
@@ -128,9 +133,9 @@ footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 <tr><td data-label="What"><strong>A random id for each phone you use</strong>, the app version and when it last synced</td><td data-label="Why">To keep backups from different phones apart</td><td data-label="How long">Until you delete your account</td></tr>
 <tr><td data-label="What"><strong>Friends and focus rooms:</strong> your friends and requests, invite codes, cheers, battles, challenges, rooms you create or join (with their name and goal), who is focusing now, and reports you send</td><td data-label="Why">To run the Friends features</td><td data-label="How long">Until you delete your account (see section 9 for what stays)</td></tr>
 </tbody></table></div>
-<p><strong>Never sent:</strong> your limits, plan and other settings (they stay on your phone and are not restored on a new one), anything read from your screen, clip codes, what you watched, your messages, Usage access times, or your app-by-app use of other apps.</p>
+<p><strong>Never sent:</strong> your plan and settings (they stay on your phone and are not restored on a new one; only the limit a day was measured against goes with that day's total), anything read from your screen, clip codes, what you watched, your messages, Usage access times, or your app-by-app use of other apps.</p>
 <h2 id="7-pro-and-the-free-pro-days">7. Pro and the free Pro days</h2>
-<p>ThumbRest Pro is a subscription through Google Play. After you sign in, our server can give you 7 free days of Pro. No card is needed for the free days.</p>
+<p>ThumbRest Pro is a subscription through Google Play. Our server can give you 7 free days of Pro. No card and no Google account are needed. Without a Google sign-in, ThumbRest makes a nameless account for this phone (no name, no email) that holds only your free-days record and purchase details below. With no sign-in, this nameless account is the only thing of yours on our server. Settings &gt; Privacy and data &gt; Delete all data in the app removes it. If you sign in with Google later, it joins that same account.</p>
 <p>For this, our server keeps:</p>
 <ul>
 <li><strong>Purchase details:</strong> the Google Play purchase token, the plan (monthly or yearly), its state (for example active, cancelled or expired), its end date, and whether it has a founding price. <strong>We never see your card or payment details.</strong> Google Play handles payment.</li>
@@ -147,7 +152,7 @@ footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 <li>You can remove or block anyone.</li>
 </ul>
 <h2 id="9-deleting-your-data">9. Deleting your data</h2>
-<p><strong>In the app:</strong> Settings &gt; Account and backup &gt; Delete account. This removes your ThumbRest account and your data on our server: backed-up history, friends, battles, cheers, room memberships, your free-days record and your purchase records. Then this phone is cleared too. It can't be undone.</p>
+<p><strong>Signed in with Google:</strong> in the app, Settings &gt; Account and backup &gt; Delete account. This removes your ThumbRest account and your data on our server: backed-up history, friends, battles, cheers, room memberships, your free-days record and your purchase records. Then this phone is cleared too. It can't be undone.</p>
 <p><strong>Unused accounts:</strong> an account with no sign-in and no sync from any phone for 12 months is deleted automatically, with all its data, as if you had deleted it yourself.</p>
 <p><strong>On the web:</strong> https://ashwinsupernova.github.io/thumbrest-legal/delete-account/, or write to <strong>hello@planet-x.world</strong> from the email address of your account.</p>
 <p><strong>What stays after deletion, and why:</strong></p>
@@ -157,7 +162,7 @@ footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 <li><strong>Challenges you created</strong> are deleted for everyone in them.</li>
 <li><strong>Reports</strong> you sent, or that others sent about you, stay so we can keep Friends safe. They are no longer linked to your account, but may hold a copy of the name and handle shown at the time.</li>
 </ul>
-<p><strong>Not signed in?</strong> Settings &gt; Delete all data erases everything on your phone, and deletes any "Help fix filters" reports this phone sent (section 5). Uninstalling ThumbRest also removes the data on your phone.</p>
+<p><strong>Not signed in?</strong> The only thing on our server is the nameless Pro account (if you started the free Pro days or bought Pro) and any "Help fix filters" reports this phone sent (section 5). Settings &gt; Privacy and data &gt; Delete all data in the app removes the nameless Pro account and those reports from our server, and erases everything on your phone. Uninstalling ThumbRest alone removes the data on your phone but does not remove the nameless Pro account from our server.</p>
 <h2 id="10-who-we-share-data-with">10. Who we share data with</h2>
 <p><strong>We never sell your data and never share it for ads.</strong></p>
 <p>We use a few service providers. They handle data only to run ThumbRest for us:</p>
